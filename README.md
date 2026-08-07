@@ -94,7 +94,6 @@ TP1C2025 k3052 LOS_DBS 75/
 ├── 📄 Enunciado.pdf                       # Especificación oficial de requerimientos UTN
 ├── 🖼️ DER.jpg                              # Diagrama Entidad-Relación (Modelo OLTP 3NF)
 ├── 🖼️ DER_BI.jpg                           # Modelo Dimensional (Star Schema OLAP)
-├── 📄 readme.txt                           # Integrantes del grupo y legajos
 └── 📂 Data/
     ├── 📜 script_creacion_inicial.sql      # Creación del modelo OLTP, tablas y Stored Procedures ETL
     └── 📜 script_creacion_BI.sql           # Creación del modelo BI, funciones y Vistas Analíticas
@@ -152,13 +151,6 @@ SELECT * FROM LOS_DBS.vista_conversion_de_pedidos;
 ```
 
 ---
-
-## 👨‍💻 Integrantes (Grupo 75 - `LOS_DBS`)
-
-- **Agustín Manuel Gualtieri** (Legajo: `207581-7`)
-- **Matías Fabián Aponte** (Legajo: `208878-2`)
-- **Ezequiel Dante Aruquipa Vargas** (Legajo: `164257-1`)
-- **Ramón Valenzuela** (Legajo: `204131-5`)
 
 - **Universidad:** Universidad Tecnológica Nacional (UTN FRBA)
 - **Materia:** Gestión de Datos
