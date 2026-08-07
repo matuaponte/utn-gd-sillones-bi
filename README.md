@@ -1,4 +1,4 @@
-# 🛋️ Sistema de Gestión de Datos & Business Intelligence — Fábrica y Comercialización de Sillones
+# [🛋️ Sistema de Gestión de Datos & Business Intelligence — Fábrica y Comercialización de Sillones](https://github.com/matuaponte/utn-gd-sillones-bi/blob/main/Enunciado.pdf)
 
 > **Trabajo Práctico Integrador — Gestión de Datos (UTN FRBA)**  
 > **Curso:** K3052 | **Grupo:** 75 (`LOS_DBS`)  
